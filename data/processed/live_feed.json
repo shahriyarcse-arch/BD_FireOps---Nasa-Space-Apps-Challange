@@ -1,10 +1,10 @@
 {
   "kind": "firms_nrt_snapshot",
   "status": "ok",
-  "fetched_at": "2026-12-02T01:59Z",
+  "fetched_at": "2026-12-03T06:54Z",
   "window_days": 5,
-  "window_end": "2026-12-02",
-  "latest_acq_date": "2026-12-01",
+  "window_end": "2026-12-03",
+  "latest_acq_date": "2026-12-02",
   "bbox": "91.9,21.4,92.9,23.8",
   "study_area": "Chittagong Hill Tracts (Bandarban, Khagrachhari, Rangamati)",
   "sources": {
@@ -12,8 +12,8 @@
       "label": "NOAA-20 VIIRS 375 m",
       "family": "viirs",
       "status": "ok",
-      "raw_rows": 3,
-      "kept_rows": 3,
+      "raw_rows": 4,
+      "kept_rows": 4,
       "cht_rows": 3
     },
     "noaa21": {
@@ -37,24 +37,11 @@
   "cht_viirs_count": 7,
   "cht_modis_count": 0,
   "by_district": {
-    "Rangamati": 6,
-    "Khagrachhari": 1
+    "Rangamati": 5,
+    "Khagrachhari": 2
   },
   "note": "Provisional near-real-time detections. Not converted to MODIS-equivalent: the BD-FireOps calibration applies to monthly regional totals only.",
   "detections": [
-    {
-      "latitude": 22.87493,
-      "longitude": 92.1026,
-      "acq_date": "2026-11-28",
-      "acq_time": 722,
-      "satellite": "N20",
-      "confidence": "n",
-      "frp": 3.11,
-      "daynight": "D",
-      "district": "Rangamati",
-      "sensor_key": "noaa20",
-      "sensor_label": "NOAA-20 VIIRS 375 m"
-    },
     {
       "latitude": 22.71907,
       "longitude": 92.09203,
@@ -78,6 +65,19 @@
       "frp": 3.29,
       "daynight": "D",
       "district": "Rangamati",
+      "sensor_key": "noaa20",
+      "sensor_label": "NOAA-20 VIIRS 375 m"
+    },
+    {
+      "latitude": 23.19748,
+      "longitude": 91.95107,
+      "acq_date": "2026-12-02",
+      "acq_time": 748,
+      "satellite": "N20",
+      "confidence": "n",
+      "frp": 4.27,
+      "daynight": "D",
+      "district": "Khagrachhari",
       "sensor_key": "noaa20",
       "sensor_label": "NOAA-20 VIIRS 375 m"
     },
@@ -135,6 +135,19 @@
     }
   ],
   "outside_cht": [
+    {
+      "latitude": 23.00541,
+      "longitude": 92.58857,
+      "acq_date": "2026-12-02",
+      "acq_time": 748,
+      "satellite": "N20",
+      "confidence": "n",
+      "frp": 1.59,
+      "daynight": "D",
+      "district": "",
+      "sensor_key": "noaa20",
+      "sensor_label": "NOAA-20 VIIRS 375 m"
+    },
     {
       "latitude": 23.24676,
       "longitude": 92.84275,
