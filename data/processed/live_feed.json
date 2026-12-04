@@ -1,10 +1,10 @@
 {
   "kind": "firms_nrt_snapshot",
   "status": "ok",
-  "fetched_at": "2026-12-03T06:54Z",
+  "fetched_at": "2026-12-04T07:43Z",
   "window_days": 5,
-  "window_end": "2026-12-03",
-  "latest_acq_date": "2026-12-02",
+  "window_end": "2026-12-04",
+  "latest_acq_date": "2026-12-03",
   "bbox": "91.9,21.4,92.9,23.8",
   "study_area": "Chittagong Hill Tracts (Bandarban, Khagrachhari, Rangamati)",
   "sources": {
@@ -12,9 +12,9 @@
       "label": "NOAA-20 VIIRS 375 m",
       "family": "viirs",
       "status": "ok",
-      "raw_rows": 4,
-      "kept_rows": 4,
-      "cht_rows": 3
+      "raw_rows": 5,
+      "kept_rows": 5,
+      "cht_rows": 4
     },
     "noaa21": {
       "label": "NOAA-21 VIIRS 375 m",
@@ -33,11 +33,11 @@
       "cht_rows": 0
     }
   },
-  "cht_count": 7,
-  "cht_viirs_count": 7,
+  "cht_count": 8,
+  "cht_viirs_count": 8,
   "cht_modis_count": 0,
   "by_district": {
-    "Rangamati": 5,
+    "Rangamati": 6,
     "Khagrachhari": 2
   },
   "note": "Provisional near-real-time detections. Not converted to MODIS-equivalent: the BD-FireOps calibration applies to monthly regional totals only.",
@@ -78,6 +78,19 @@
       "frp": 4.27,
       "daynight": "D",
       "district": "Khagrachhari",
+      "sensor_key": "noaa20",
+      "sensor_label": "NOAA-20 VIIRS 375 m"
+    },
+    {
+      "latitude": 22.80303,
+      "longitude": 92.0495,
+      "acq_date": "2026-12-03",
+      "acq_time": 730,
+      "satellite": "N20",
+      "confidence": "n",
+      "frp": 15.61,
+      "daynight": "D",
+      "district": "Rangamati",
       "sensor_key": "noaa20",
       "sensor_label": "NOAA-20 VIIRS 375 m"
     },
