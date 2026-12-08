@@ -1,10 +1,10 @@
 {
   "kind": "firms_nrt_snapshot",
   "status": "ok",
-  "fetched_at": "2026-12-07T07:42Z",
+  "fetched_at": "2026-12-08T01:46Z",
   "window_days": 5,
-  "window_end": "2026-12-07",
-  "latest_acq_date": "2026-12-06",
+  "window_end": "2026-12-08",
+  "latest_acq_date": "2026-12-07",
   "bbox": "91.9,21.4,92.9,23.8",
   "study_area": "Chittagong Hill Tracts (Bandarban, Khagrachhari, Rangamati)",
   "sources": {
@@ -20,9 +20,9 @@
       "label": "NOAA-21 VIIRS 375 m",
       "family": "viirs",
       "status": "ok",
-      "raw_rows": 4,
-      "kept_rows": 3,
-      "cht_rows": 3
+      "raw_rows": 6,
+      "kept_rows": 5,
+      "cht_rows": 5
     },
     "modis": {
       "label": "Terra/Aqua MODIS 1 km",
@@ -33,28 +33,15 @@
       "cht_rows": 0
     }
   },
-  "cht_count": 7,
-  "cht_viirs_count": 7,
+  "cht_count": 9,
+  "cht_viirs_count": 9,
   "cht_modis_count": 0,
   "by_district": {
-    "Rangamati": 4,
-    "Bandarban": 3
+    "Bandarban": 4,
+    "Rangamati": 5
   },
   "note": "Provisional near-real-time detections. Not converted to MODIS-equivalent: the BD-FireOps calibration applies to monthly regional totals only.",
   "detections": [
-    {
-      "latitude": 22.80303,
-      "longitude": 92.0495,
-      "acq_date": "2026-12-03",
-      "acq_time": 730,
-      "satellite": "N20",
-      "confidence": "n",
-      "frp": 15.61,
-      "daynight": "D",
-      "district": "Rangamati",
-      "sensor_key": "noaa20",
-      "sensor_label": "NOAA-20 VIIRS 375 m"
-    },
     {
       "latitude": 21.70932,
       "longitude": 92.13539,
@@ -95,6 +82,19 @@
       "sensor_label": "NOAA-20 VIIRS 375 m"
     },
     {
+      "latitude": 22.49865,
+      "longitude": 92.15086,
+      "acq_date": "2026-12-07",
+      "acq_time": 754,
+      "satellite": "N20",
+      "confidence": "n",
+      "frp": 2.54,
+      "daynight": "D",
+      "district": "Rangamati",
+      "sensor_key": "noaa20",
+      "sensor_label": "NOAA-20 VIIRS 375 m"
+    },
+    {
       "latitude": 21.42191,
       "longitude": 92.48113,
       "acq_date": "2026-12-05",
@@ -128,6 +128,32 @@
       "satellite": "N21",
       "confidence": "n",
       "frp": 3.7,
+      "daynight": "D",
+      "district": "Rangamati",
+      "sensor_key": "noaa21",
+      "sensor_label": "NOAA-21 VIIRS 375 m"
+    },
+    {
+      "latitude": 22.08319,
+      "longitude": 92.17245,
+      "acq_date": "2026-12-07",
+      "acq_time": 656,
+      "satellite": "N21",
+      "confidence": "n",
+      "frp": 3.57,
+      "daynight": "D",
+      "district": "Bandarban",
+      "sensor_key": "noaa21",
+      "sensor_label": "NOAA-21 VIIRS 375 m"
+    },
+    {
+      "latitude": 22.7988,
+      "longitude": 92.08308,
+      "acq_date": "2026-12-07",
+      "acq_time": 658,
+      "satellite": "N21",
+      "confidence": "n",
+      "frp": 1.77,
       "daynight": "D",
       "district": "Rangamati",
       "sensor_key": "noaa21",
