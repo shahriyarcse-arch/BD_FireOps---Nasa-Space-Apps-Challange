@@ -135,5 +135,7 @@
       "sensor_key": "noaa21",
       "sensor_label": "NOAA-21 VIIRS 375 m"
     }
-  ]
+  ],
+  "last_attempt": "2026-12-25T22:43Z",
+  "last_attempt_status": "error"
 }
