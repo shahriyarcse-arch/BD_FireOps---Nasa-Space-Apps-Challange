@@ -1,7 +1,7 @@
 {
   "kind": "firms_nrt_snapshot",
   "status": "ok",
-  "fetched_at": "2026-12-25T05:38Z",
+  "fetched_at": "2026-12-25T13:29Z",
   "window_days": 5,
   "window_end": "2026-12-25",
   "latest_acq_date": "2026-12-24",
