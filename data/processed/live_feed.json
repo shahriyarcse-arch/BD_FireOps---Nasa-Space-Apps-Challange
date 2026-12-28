@@ -1,9 +1,9 @@
 {
   "kind": "firms_nrt_snapshot",
   "status": "ok",
-  "fetched_at": "2026-12-27T22:03Z",
+  "fetched_at": "2026-12-28T05:53Z",
   "window_days": 5,
-  "window_end": "2026-12-27",
+  "window_end": "2026-12-28",
   "latest_acq_date": "2026-12-27",
   "bbox": "91.9,21.4,92.9,23.8",
   "study_area": "Chittagong Hill Tracts (Bandarban, Khagrachhari, Rangamati)",
@@ -20,8 +20,8 @@
       "label": "NOAA-21 VIIRS 375 m",
       "family": "viirs",
       "status": "ok",
-      "raw_rows": 5,
-      "kept_rows": 5,
+      "raw_rows": 4,
+      "kept_rows": 4,
       "cht_rows": 3
     },
     "modis": {
@@ -109,19 +109,6 @@
       "district": "",
       "sensor_key": "noaa20",
       "sensor_label": "NOAA-20 VIIRS 375 m"
-    },
-    {
-      "latitude": 22.66486,
-      "longitude": 92.63655,
-      "acq_date": "2026-12-23",
-      "acq_time": 656,
-      "satellite": "N21",
-      "confidence": "n",
-      "frp": 2.56,
-      "daynight": "D",
-      "district": "",
-      "sensor_key": "noaa21",
-      "sensor_label": "NOAA-21 VIIRS 375 m"
     },
     {
       "latitude": 21.85211,
