@@ -1,10 +1,10 @@
 {
   "kind": "firms_nrt_snapshot",
   "status": "ok",
-  "fetched_at": "2026-12-30T05:55Z",
+  "fetched_at": "2026-12-30T14:00Z",
   "window_days": 5,
   "window_end": "2026-12-30",
-  "latest_acq_date": "2026-12-29",
+  "latest_acq_date": "2026-12-30",
   "bbox": "91.9,21.4,92.9,23.8",
   "study_area": "Chittagong Hill Tracts (Bandarban, Khagrachhari, Rangamati)",
   "sources": {
@@ -12,16 +12,16 @@
       "label": "NOAA-20 VIIRS 375 m",
       "family": "viirs",
       "status": "ok",
-      "raw_rows": 3,
-      "kept_rows": 3,
-      "cht_rows": 2
+      "raw_rows": 7,
+      "kept_rows": 7,
+      "cht_rows": 4
     },
     "noaa21": {
       "label": "NOAA-21 VIIRS 375 m",
       "family": "viirs",
       "status": "ok",
-      "raw_rows": 4,
-      "kept_rows": 4,
+      "raw_rows": 5,
+      "kept_rows": 5,
       "cht_rows": 2
     },
     "modis": {
@@ -33,12 +33,13 @@
       "cht_rows": 0
     }
   },
-  "cht_count": 4,
-  "cht_viirs_count": 4,
+  "cht_count": 6,
+  "cht_viirs_count": 6,
   "cht_modis_count": 0,
   "by_district": {
-    "Bandarban": 2,
-    "Rangamati": 2
+    "Bandarban": 3,
+    "Rangamati": 2,
+    "Khagrachhari": 1
   },
   "note": "Provisional near-real-time detections. Not converted to MODIS-equivalent: the BD-FireOps calibration applies to monthly regional totals only.",
   "detections": [
@@ -65,6 +66,32 @@
       "frp": 4.51,
       "daynight": "D",
       "district": "Rangamati",
+      "sensor_key": "noaa20",
+      "sensor_label": "NOAA-20 VIIRS 375 m"
+    },
+    {
+      "latitude": 21.73644,
+      "longitude": 92.29277,
+      "acq_date": "2026-12-30",
+      "acq_time": 722,
+      "satellite": "N20",
+      "confidence": "n",
+      "frp": 3.48,
+      "daynight": "D",
+      "district": "Bandarban",
+      "sensor_key": "noaa20",
+      "sensor_label": "NOAA-20 VIIRS 375 m"
+    },
+    {
+      "latitude": 23.27383,
+      "longitude": 92.07612,
+      "acq_date": "2026-12-30",
+      "acq_time": 722,
+      "satellite": "N20",
+      "confidence": "n",
+      "frp": 1.89,
+      "daynight": "D",
+      "district": "Khagrachhari",
       "sensor_key": "noaa20",
       "sensor_label": "NOAA-20 VIIRS 375 m"
     },
@@ -110,6 +137,32 @@
       "sensor_label": "NOAA-20 VIIRS 375 m"
     },
     {
+      "latitude": 21.82089,
+      "longitude": 92.06237,
+      "acq_date": "2026-12-30",
+      "acq_time": 722,
+      "satellite": "N20",
+      "confidence": "n",
+      "frp": 2.01,
+      "daynight": "D",
+      "district": "",
+      "sensor_key": "noaa20",
+      "sensor_label": "NOAA-20 VIIRS 375 m"
+    },
+    {
+      "latitude": 21.82148,
+      "longitude": 92.06671,
+      "acq_date": "2026-12-30",
+      "acq_time": 722,
+      "satellite": "N20",
+      "confidence": "n",
+      "frp": 2.01,
+      "daynight": "D",
+      "district": "",
+      "sensor_key": "noaa20",
+      "sensor_label": "NOAA-20 VIIRS 375 m"
+    },
+    {
       "latitude": 21.85211,
       "longitude": 92.05577,
       "acq_date": "2026-12-27",
@@ -130,6 +183,19 @@
       "satellite": "N21",
       "confidence": "n",
       "frp": 8.77,
+      "daynight": "D",
+      "district": "",
+      "sensor_key": "noaa21",
+      "sensor_label": "NOAA-21 VIIRS 375 m"
+    },
+    {
+      "latitude": 21.85652,
+      "longitude": 92.05589,
+      "acq_date": "2026-12-30",
+      "acq_time": 626,
+      "satellite": "N21",
+      "confidence": "n",
+      "frp": 2.27,
       "daynight": "D",
       "district": "",
       "sensor_key": "noaa21",
