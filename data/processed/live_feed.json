@@ -1,7 +1,7 @@
 {
   "kind": "firms_nrt_snapshot",
   "status": "ok",
-  "fetched_at": "2026-12-31T14:17Z",
+  "fetched_at": "2026-12-31T23:24Z",
   "window_days": 5,
   "window_end": "2026-12-31",
   "latest_acq_date": "2026-12-31",
@@ -12,8 +12,8 @@
       "label": "NOAA-20 VIIRS 375 m",
       "family": "viirs",
       "status": "ok",
-      "raw_rows": 9,
-      "kept_rows": 9,
+      "raw_rows": 10,
+      "kept_rows": 10,
       "cht_rows": 4
     },
     "noaa21": {
@@ -184,6 +184,19 @@
       "confidence": "n",
       "frp": 2.44,
       "daynight": "D",
+      "district": "",
+      "sensor_key": "noaa20",
+      "sensor_label": "NOAA-20 VIIRS 375 m"
+    },
+    {
+      "latitude": 22.51937,
+      "longitude": 92.88483,
+      "acq_date": "2026-12-31",
+      "acq_time": 1932,
+      "satellite": "N20",
+      "confidence": "n",
+      "frp": 0.42,
+      "daynight": "N",
       "district": "",
       "sensor_key": "noaa20",
       "sensor_label": "NOAA-20 VIIRS 375 m"
