@@ -1,9 +1,9 @@
 {
   "kind": "firms_nrt_snapshot",
   "status": "ok",
-  "fetched_at": "2026-12-31T23:24Z",
+  "fetched_at": "2027-01-01T06:24Z",
   "window_days": 5,
-  "window_end": "2026-12-31",
+  "window_end": "2027-01-01",
   "latest_acq_date": "2026-12-31",
   "bbox": "91.9,21.4,92.9,23.8",
   "study_area": "Chittagong Hill Tracts (Bandarban, Khagrachhari, Rangamati)",
@@ -12,17 +12,17 @@
       "label": "NOAA-20 VIIRS 375 m",
       "family": "viirs",
       "status": "ok",
-      "raw_rows": 10,
-      "kept_rows": 10,
+      "raw_rows": 9,
+      "kept_rows": 9,
       "cht_rows": 4
     },
     "noaa21": {
       "label": "NOAA-21 VIIRS 375 m",
       "family": "viirs",
       "status": "ok",
-      "raw_rows": 5,
-      "kept_rows": 5,
-      "cht_rows": 2
+      "raw_rows": 3,
+      "kept_rows": 3,
+      "cht_rows": 1
     },
     "modis": {
       "label": "Terra/Aqua MODIS 1 km",
@@ -33,11 +33,11 @@
       "cht_rows": 0
     }
   },
-  "cht_count": 6,
-  "cht_viirs_count": 6,
+  "cht_count": 5,
+  "cht_viirs_count": 5,
   "cht_modis_count": 0,
   "by_district": {
-    "Rangamati": 2,
+    "Rangamati": 1,
     "Bandarban": 1,
     "Khagrachhari": 3
   },
@@ -96,19 +96,6 @@
       "sensor_label": "NOAA-20 VIIRS 375 m"
     },
     {
-      "latitude": 22.49178,
-      "longitude": 92.15699,
-      "acq_date": "2026-12-27",
-      "acq_time": 722,
-      "satellite": "N21",
-      "confidence": "n",
-      "frp": 4.86,
-      "daynight": "D",
-      "district": "Rangamati",
-      "sensor_key": "noaa21",
-      "sensor_label": "NOAA-21 VIIRS 375 m"
-    },
-    {
       "latitude": 23.02275,
       "longitude": 92.03339,
       "acq_date": "2026-12-31",
@@ -123,19 +110,6 @@
     }
   ],
   "outside_cht": [
-    {
-      "latitude": 22.62863,
-      "longitude": 91.9269,
-      "acq_date": "2026-12-27",
-      "acq_time": 639,
-      "satellite": "N20",
-      "confidence": "n",
-      "frp": 3.88,
-      "daynight": "D",
-      "district": "",
-      "sensor_key": "noaa20",
-      "sensor_label": "NOAA-20 VIIRS 375 m"
-    },
     {
       "latitude": 21.82089,
       "longitude": 92.06237,
@@ -200,19 +174,6 @@
       "district": "",
       "sensor_key": "noaa20",
       "sensor_label": "NOAA-20 VIIRS 375 m"
-    },
-    {
-      "latitude": 21.85211,
-      "longitude": 92.05577,
-      "acq_date": "2026-12-27",
-      "acq_time": 722,
-      "satellite": "N21",
-      "confidence": "n",
-      "frp": 4.32,
-      "daynight": "D",
-      "district": "",
-      "sensor_key": "noaa21",
-      "sensor_label": "NOAA-21 VIIRS 375 m"
     },
     {
       "latitude": 23.67361,
